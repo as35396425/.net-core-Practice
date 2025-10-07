@@ -1,7 +1,12 @@
 
-using WebApplication2._Middleware;
 using WebApplication2.Repository;
+using Microsoft.EntityFrameworkCore;
+using WebApplication2.Models;
 var builder = WebApplication.CreateBuilder(args);
+
+var connectString = builder.Configuration.GetConnectionString("DefaultConnection");
+
+
 
 // Add services to the container.
 builder.Services.AddControllers();
@@ -11,8 +16,18 @@ builder.Services.AddSwaggerGen();
 
 builder.Services.AddScoped(typeof(IRepo<>), typeof(FakeRepo<>));
 builder.Services.AddScoped(typeof(IRepo<>), typeof(FakeRepo2<>));
+builder.Services.AddScoped(typeof(IRepo<Product>), typeof(Repo<Product>));
+
+//解法一：抽出非泛型的基底介面
+builder.Services.AddScoped<IRepoGeneral, FakeRepoGeneral<Students>>();
+builder.Services.AddScoped<IRepoGeneral,FakeRepoG2<Product>>();
+//builder.Services.AddScoped(typeof(IRepoGeneral), typeof(RepoG<>));
 
 
+builder.Services.AddDbContext<ProductContext>(option =>
+    option.UseSqlite(connectString)
+    );
+builder.Services.AddTransient<ProductContext>();
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.
@@ -75,3 +90,4 @@ static async void MapFunction(HttpContext a)
 
 
 app.Run();
+
