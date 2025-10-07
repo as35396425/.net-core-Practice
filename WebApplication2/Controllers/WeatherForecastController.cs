@@ -3,7 +3,7 @@ using WebApplication2.Repository;
 <<<<<<< HEAD
 using WebApplication2.Models;
 =======
-//·~°ÈÅÞ¿è¥i¥H¼g¦bService¼h
+//ï¿½~ï¿½ï¿½ï¿½Þ¿ï¿½iï¿½Hï¿½gï¿½bServiceï¿½h
 >>>>>>> c5822f47e1afc641c9aa754f6f731de6ef83e19c
 namespace WebApplication2.Controllers
 {
@@ -19,13 +19,11 @@ namespace WebApplication2.Controllers
         private readonly ILogger<WeatherForecastController> _logger;
         private readonly IRepo<Students> _repo;
         private readonly IRepo<Students> _repo2;
-<<<<<<< HEAD
         //private readonly IRepo<Product> _repoProducts;
         IRepoGeneral _repoGeneral;
         IRepoGeneral _repoGenera2;
         public WeatherForecastController(ILogger<WeatherForecastController> logger, IEnumerable<IRepo<Students>> repoCollect,
         IEnumerable<IRepoGeneral> RepoGeneralCollect)
-=======
         private readonly IRepo<Product> _Productrepo;
         private readonly IBaseRepo<Product> _ProductBaseRepo;
 
@@ -33,12 +31,10 @@ namespace WebApplication2.Controllers
         public WeatherForecastController(ILogger<WeatherForecastController> logger, 
             IEnumerable<IRepo<Students>> repoCollect, IEnumerable<IRepo<Product>> ProductRepo,
             IBaseRepo<Product> productBaseRepo)
->>>>>>> c5822f47e1afc641c9aa754f6f731de6ef83e19c
         {
             _logger = logger;
             _repo = repoCollect.ToList()[0];
             _repo2 = repoCollect.ToList()[1];
-<<<<<<< HEAD
 
             //_repoProducts = repoCollect.ToList()[2];
             //_context = context;
@@ -46,10 +42,8 @@ namespace WebApplication2.Controllers
             _repoGeneral = RepoGeneralCollect.ToList()[0];
             _repoGenera2 = RepoGeneralCollect.ToList()[1];
 
-=======
             _Productrepo = ProductRepo.ToList()[0];
             _ProductBaseRepo = productBaseRepo;
->>>>>>> c5822f47e1afc641c9aa754f6f731de6ef83e19c
         }
 
         [HttpGet]

@@ -16,17 +16,14 @@ builder.Services.AddSwaggerGen();
 
 builder.Services.AddScoped(typeof(IRepo<>), typeof(FakeRepo<>));
 builder.Services.AddScoped(typeof(IRepo<>), typeof(FakeRepo2<>));
-<<<<<<< HEAD
 builder.Services.AddScoped(typeof(IRepo<Product>), typeof(Repo<Product>));
 
 //解法一：抽出非泛型的基底介面
 builder.Services.AddScoped<IRepoGeneral, FakeRepoGeneral<Students>>();
 builder.Services.AddScoped<IRepoGeneral,FakeRepoG2<Product>>();
 //builder.Services.AddScoped(typeof(IRepoGeneral), typeof(RepoG<>));
-=======
 builder.Services.AddScoped(typeof(IRepo<>), typeof(FakeRepoProduct<>));
 builder.Services.AddScoped(typeof(IBaseRepo<>), typeof(RepoEnum<>));
->>>>>>> c5822f47e1afc641c9aa754f6f731de6ef83e19c
 
 
 builder.Services.AddDbContext<ProductContext>(option =>

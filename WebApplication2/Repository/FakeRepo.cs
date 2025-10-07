@@ -1,10 +1,4 @@
-<<<<<<< HEAD
 ﻿using WebApplication2.Models;
-=======
-﻿using System.Collections.Generic;
-using System.Xml.Linq;
-
->>>>>>> c5822f47e1afc641c9aa754f6f731de6ef83e19c
 namespace WebApplication2.Repository
 {
     public class FakeRepo<T> : IRepo<T> where T : Students
@@ -47,14 +41,12 @@ namespace WebApplication2.Repository
     public class Repo<T> : IRepo<T>
     {
 
-<<<<<<< HEAD
         private readonly ProductContext _context;
 
 
         public Repo(ProductContext context)
         {
             _context = context;
-=======
     public class FakeRepoProduct<T> : IRepo<T> 
     {
 
@@ -83,13 +75,11 @@ namespace WebApplication2.Repository
         public void Add(T entity)
         {
             _items.Add(entity);
->>>>>>> c5822f47e1afc641c9aa754f6f731de6ef83e19c
         }
 
         public IQueryable<T> GetAll()
         {
 
-<<<<<<< HEAD
             var r = _context.AspNetUsers.AsQueryable();
 
             var res = r.Select(c => new
@@ -103,12 +93,10 @@ namespace WebApplication2.Repository
 
 
     }
-=======
             return _items.AsQueryable();
         }
     }
 
 
->>>>>>> c5822f47e1afc641c9aa754f6f731de6ef83e19c
 
 }
