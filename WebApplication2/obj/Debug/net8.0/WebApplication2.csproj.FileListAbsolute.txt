@@ -33,3 +33,4 @@ C:\Users\yuyao.yang\source\repos\WebApplication2\WebApplication2\obj\Debug\net8.
 C:\Users\yuyao.yang\source\repos\WebApplication2\WebApplication2\obj\Debug\net8.0\WebApplication2.pdb
 C:\Users\yuyao.yang\source\repos\WebApplication2\WebApplication2\obj\Debug\net8.0\WebApplication2.genruntimeconfig.cache
 C:\Users\yuyao.yang\source\repos\WebApplication2\WebApplication2\obj\Debug\net8.0\ref\WebApplication2.dll
+C:\Users\yuyao.yang\source\repos\WebApplication2\WebApplication2\obj\Debug\net8.0\WebApplication2.sourcelink.json
