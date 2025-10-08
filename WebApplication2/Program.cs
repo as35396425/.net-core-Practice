@@ -12,7 +12,9 @@ builder.Services.AddSwaggerGen();
 builder.Services.AddScoped(typeof(IRepo<>), typeof(FakeRepo<>));
 builder.Services.AddScoped(typeof(IRepo<>), typeof(FakeRepo2<>));
 builder.Services.AddScoped(typeof(IRepo<>), typeof(FakeRepoProduct<>));
-builder.Services.AddScoped(typeof(IBaseRepo<>), typeof(RepoEnum<>));
+
+
+builder.Services.AddSingleton(typeof(IBaseRepo<>), typeof(RepoEnum<>));
 
 
 var app = builder.Build();

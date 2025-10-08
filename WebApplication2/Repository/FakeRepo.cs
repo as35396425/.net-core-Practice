@@ -59,18 +59,13 @@ namespace WebApplication2.Repository
     }
     public class RepoEnum<T> : IBaseRepo<T> 
     {
-        
-        //readonly IEnumerable<T> _items;
-
 
         private readonly List<T> _items = new ();
         
-
         public void Add(T entity)
         {
             _items.Add(entity);
         }
-
         public IQueryable<T> GetAll()
         {
 
